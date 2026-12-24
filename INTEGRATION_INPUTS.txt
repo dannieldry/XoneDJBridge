@@ -1,0 +1,7 @@
+Archivos de partida aportados en la conversación:
+- mixxx-android-main.zip (código fuente Android Mixxx)
+- mixxx-denon-lc6000-main(1).zip (mapping LC6000)
+- denon-lc6000-prime.zip (copia del mapping LC6000; mismo contenido funcional)
+- mixxx-android-v1.12.0.apk (APK precompilado original; no modificado ni reempaquetado)
+
+Esta integración se basa en el árbol de código fuente, no modifica el APK precompilado.
